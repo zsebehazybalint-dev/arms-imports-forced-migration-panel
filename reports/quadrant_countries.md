@@ -1,0 +1,386 @@
+# Kvadránsok országai
+
+Nettó fegyverkereskedelem (x) vs. nettó migráns-állomány (y), 2000-2020, migráció 2020. Forrás: `02_descriptives_and_figures.ipynb`.
+
+## SIPRI (nagy fegyverrendszerek, TIV)
+
+### Nettó exportőr, nettó bevándorlási célpont (15 ország)
+
+- Belgium
+- France
+- Germany
+- Ireland
+- Israel
+- Italy
+- Libya
+- Netherlands
+- Panama
+- Russian Federation
+- Spain
+- Sweden
+- Switzerland
+- United Kingdom
+- United States of America
+
+### Nettó exportőr, nettó kivándorlási forrás (11 ország)
+
+- Belarus
+- Bosnia and Herzegovina
+- Bulgaria
+- Dem. People's Republic of Korea
+- Kyrgyzstan
+- Montenegro
+- Republic of Moldova
+- Serbia
+- Slovakia
+- Ukraine
+- Uzbekistan
+
+### Nettó importőr, nettó bevándorlási célpont (55 ország)
+
+- Argentina
+- Australia
+- Austria
+- Bahamas
+- Bahrain
+- Belize
+- Bhutan
+- Botswana
+- Brunei Darussalam
+- Cameroon
+- Canada
+- Chad
+- Chile
+- Congo
+- Costa Rica
+- Cyprus
+- Côte d'Ivoire
+- Denmark
+- Djibouti
+- Estonia
+- Ethiopia
+- Finland
+- Gabon
+- Gambia
+- Greece
+- Iceland
+- Iran (Islamic Republic of)
+- Japan
+- Jordan
+- Kenya
+- Kuwait
+- Lebanon
+- Luxembourg
+- Malaysia
+- Maldives
+- Malta
+- Mauritania
+- Namibia
+- New Zealand
+- Norway
+- Oman
+- Papua New Guinea
+- Peru
+- Qatar
+- Republic of Korea
+- Rwanda
+- Saudi Arabia
+- Singapore
+- Slovenia
+- South Africa
+- Thailand
+- Turkey
+- Uganda
+- United Arab Emirates
+- United Republic of Tanzania
+
+### Nettó importőr, nettó kivándorlási forrás (93 ország)
+
+- Afghanistan
+- Albania
+- Algeria
+- Angola
+- Armenia
+- Azerbaijan
+- Bangladesh
+- Barbados
+- Benin
+- Bolivia (Plurinational State of)
+- Brazil
+- Burkina Faso
+- Burundi
+- Cabo Verde
+- Cambodia
+- Central African Republic
+- China
+- Colombia
+- Comoros
+- Croatia
+- Cuba
+- Czechia
+- Democratic Republic of the Congo
+- Dominican Republic
+- Ecuador
+- Egypt
+- El Salvador
+- Equatorial Guinea
+- Eritrea
+- Eswatini
+- Fiji
+- Georgia
+- Ghana
+- Guatemala
+- Guinea
+- Guyana
+- Honduras
+- Hungary
+- India
+- Indonesia
+- Iraq
+- Jamaica
+- Kazakhstan
+- Lao People's Democratic Republic
+- Latvia
+- Lesotho
+- Liberia
+- Lithuania
+- Madagascar
+- Malawi
+- Mali
+- Mauritius
+- Mexico
+- Mongolia
+- Morocco
+- Mozambique
+- Myanmar
+- Nepal
+- Nicaragua
+- Niger
+- Nigeria
+- North Macedonia
+- Pakistan
+- Paraguay
+- Philippines
+- Poland
+- Portugal
+- Romania
+- Senegal
+- Seychelles
+- Sierra Leone
+- Solomon Islands
+- Somalia
+- South Sudan
+- Sri Lanka
+- State of Palestine
+- Sudan
+- Suriname
+- Syrian Arab Republic
+- Tajikistan
+- Timor-Leste
+- Togo
+- Tonga
+- Trinidad and Tobago
+- Tunisia
+- Turkmenistan
+- Uruguay
+- Venezuela (Bolivarian Republic of)
+- Viet Nam
+- Western Sahara
+- Yemen
+- Zambia
+- Zimbabwe
+
+## NISAT (kézi- és lőfegyverek, USD)
+
+### Nettó exportőr, nettó bevándorlási célpont (18 ország)
+
+- Austria
+- Belgium
+- Djibouti
+- Finland
+- France
+- Germany
+- Israel
+- Italy
+- Malta
+- Norway
+- Russian Federation
+- Singapore
+- South Africa
+- Spain
+- Sweden
+- Switzerland
+- Turkey
+- United States of America
+
+### Nettó exportőr, nettó kivándorlási forrás (23 ország)
+
+- Albania
+- Armenia
+- Bosnia and Herzegovina
+- Brazil
+- Bulgaria
+- Burundi
+- China
+- Comoros
+- Croatia
+- Czechia
+- Hungary
+- India
+- Kyrgyzstan
+- Montenegro
+- Myanmar
+- Portugal
+- Romania
+- Serbia
+- Slovakia
+- Sri Lanka
+- Timor-Leste
+- Tonga
+- Ukraine
+
+### Nettó importőr, nettó bevándorlási célpont (58 ország)
+
+- Andorra
+- Argentina
+- Aruba
+- Australia
+- Bahamas
+- Bahrain
+- Belize
+- Bermuda
+- Bhutan
+- Botswana
+- Cameroon
+- Canada
+- Chile
+- China, Hong Kong SAR
+- China, Macao SAR
+- Congo
+- Costa Rica
+- Cyprus
+- Côte d'Ivoire
+- Denmark
+- Estonia
+- Ethiopia
+- French Polynesia
+- Gabon
+- Gambia
+- Greece
+- Iceland
+- Iran (Islamic Republic of)
+- Ireland
+- Japan
+- Kenya
+- Kuwait
+- Lebanon
+- Luxembourg
+- Malaysia
+- Maldives
+- Mauritania
+- Mayotte
+- Namibia
+- Netherlands
+- New Caledonia
+- New Zealand
+- Oman
+- Palau
+- Panama
+- Papua New Guinea
+- Peru
+- Qatar
+- Republic of Korea
+- Rwanda
+- Saudi Arabia
+- Slovenia
+- Thailand
+- Turks and Caicos Islands
+- Uganda
+- United Arab Emirates
+- United Kingdom
+- United Republic of Tanzania
+
+### Nettó importőr, nettó kivándorlási forrás (82 ország)
+
+- Afghanistan
+- Angola
+- Antigua and Barbuda
+- Bangladesh
+- Barbados
+- Belarus
+- Benin
+- Bolivia (Plurinational State of)
+- Burkina Faso
+- Cabo Verde
+- Cambodia
+- Central African Republic
+- Colombia
+- Cook Islands
+- Cuba
+- Democratic Republic of the Congo
+- Dominica
+- Dominican Republic
+- Ecuador
+- Egypt
+- El Salvador
+- Eswatini
+- Fiji
+- Ghana
+- Greenland
+- Grenada
+- Guatemala
+- Guinea
+- Guinea-Bissau
+- Guyana
+- Honduras
+- Indonesia
+- Jamaica
+- Kiribati
+- Lao People's Democratic Republic
+- Latvia
+- Lesotho
+- Lithuania
+- Madagascar
+- Malawi
+- Mali
+- Mauritius
+- Mexico
+- Micronesia (Fed. States of)
+- Mongolia
+- Morocco
+- Mozambique
+- Nepal
+- Nicaragua
+- Niger
+- Nigeria
+- North Macedonia
+- Pakistan
+- Paraguay
+- Philippines
+- Poland
+- Saint Kitts and Nevis
+- Saint Lucia
+- Saint Vincent and the Grenadines
+- Samoa
+- Sao Tome and Principe
+- Senegal
+- Seychelles
+- Sierra Leone
+- Solomon Islands
+- Sudan
+- Suriname
+- Syrian Arab Republic
+- Tajikistan
+- Togo
+- Trinidad and Tobago
+- Tunisia
+- Turkmenistan
+- Tuvalu
+- Uruguay
+- Uzbekistan
+- Vanuatu
+- Venezuela (Bolivarian Republic of)
+- Viet Nam
+- Yemen
+- Zambia
+- Zimbabwe

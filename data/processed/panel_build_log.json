@@ -1,0 +1,2370 @@
+{
+ "ged_events_total": 417968,
+ "ged_year_range": [
+  1989,
+  2025
+ ],
+ "ged_events_dropped_international": 266,
+ "ged_deaths_dropped_international": 2610,
+ "ged_unresolved_country_events": 23,
+ "ged_unresolved_country_names": {
+  "Kingdom of eSwatini (Swaziland)": 23
+ },
+ "ged_events_window": 225164,
+ "ged_deaths_window": 1455186,
+ "ged_selection_window": [
+  2000,
+  2021
+ ],
+ "ged_cum_history_first_year": 1989,
+ "ged_grid_country_years": 4625,
+ "ged_country_years": 2000,
+ "ged_countries": 125,
+ "ged_cum_range_in_window": [
+  0,
+  794118
+ ],
+ "ged_country_years_with_events": 857,
+ "ged_scope_thresholds": {
+  "min_deaths": 500,
+  "min_years_25": 3
+ },
+ "ged_scope_countries_worldwide": 49,
+ "ged_country_totals": {
+  "SYR": 405919,
+  "AFG": 254309,
+  "ETH": 210796,
+  "MEX": 106399,
+  "IRQ": 94396,
+  "YEM": 65495,
+  "COD": 56822,
+  "NGA": 56656,
+  "SDN": 51199,
+  "PAK": 42117,
+  "SOM": 34124,
+  "IND": 33306,
+  "COL": 32150,
+  "LKA": 26942,
+  "PHL": 14585,
+  "CAF": 14219,
+  "LBY": 13986,
+  "BRA": 13907,
+  "SSD": 13597,
+  "RUS": 13196,
+  "MMR": 12605,
+  "NPL": 11559,
+  "BDI": 10053,
+  "UKR": 8943,
+  "TUR": 8683,
+  "ISR": 8505,
+  "MLI": 8302,
+  "UGA": 8039,
+  "AZE": 8038,
+  "DZA": 7541,
+  "TCD": 7324,
+  "CMR": 6714,
+  "LBR": 6125,
+  "IDN": 5199,
+  "EGY": 5116,
+  "KEN": 4646,
+  "MOZ": 4485,
+  "AGO": 4299,
+  "BFA": 4180,
+  "THA": 4034,
+  "NER": 3872,
+  "CIV": 3579,
+  "USA": 3038,
+  "LBN": 2340,
+  "RWA": 2170,
+  "IRN": 1938,
+  "ERI": 1875,
+  "GIN": 1096,
+  "SLE": 931,
+  "VEN": 759,
+  "BGD": 712,
+  "HTI": 660,
+  "GEO": 651,
+  "SAU": 467,
+  "SEN": 454,
+  "TGO": 437,
+  "TUN": 427,
+  "ECU": 392,
+  "COG": 384,
+  "UZB": 350,
+  "HND": 329,
+  "TJK": 329,
+  "PER": 313,
+  "CHN": 299,
+  "ZWE": 269,
+  "KGZ": 265,
+  "ESP": 253,
+  "FRA": 241,
+  "MDG": 234,
+  "PNG": 228,
+  "GTM": 223,
+  "ZAF": 180,
+  "GHA": 180,
+  "JAM": 138,
+  "TZA": 131,
+  "SLV": 120,
+  "JOR": 97,
+  "LAO": 93,
+  "MKD": 75,
+  "MYS": 70,
+  "GBR": 67,
+  "NAM": 60,
+  "MAR": 59,
+  "ARM": 56,
+  "BOL": 51,
+  "DJI": 45,
+  "BEL": 38,
+  "MRT": 33,
+  "BHR": 31,
+  "GUY": 29,
+  "KWT": 26,
+  "CAN": 24,
+  "KHM": 22,
+  "BEN": 13,
+  "DEU": 12,
+  "GMB": 10,
+  "ZMB": 8,
+  "PRY": 7,
+  "SWE": 5,
+  "AUT": 4,
+  "AUS": 2,
+  "PAN": 1,
+  "ARE": 1,
+  "ALB": 0,
+  "ARG": 0,
+  "BWA": 0,
+  "BTN": 0,
+  "BIH": 0,
+  "COM": 0,
+  "ITA": 0,
+  "HRV": 0,
+  "GNB": 0,
+  "CRI": 0,
+  "CYP": 0,
+  "LSO": 0,
+  "MDA": 0,
+  "MLT": 0,
+  "POL": 0,
+  "NLD": 0,
+  "NIC": 0,
+  "SLB": 0,
+  "SRB": 0,
+  "ROU": 0,
+  "QAT": 0,
+  "TTO": 0
+ },
+ "ged_country_years_over_25": {
+  "AFG": 22,
+  "AGO": 11,
+  "ALB": 0,
+  "ARE": 0,
+  "ARG": 0,
+  "ARM": 0,
+  "AUS": 0,
+  "AUT": 0,
+  "AZE": 7,
+  "BDI": 17,
+  "BEL": 1,
+  "BEN": 0,
+  "BFA": 7,
+  "BGD": 9,
+  "BHR": 1,
+  "BIH": 0,
+  "BOL": 1,
+  "BRA": 18,
+  "BTN": 0,
+  "BWA": 0,
+  "CAF": 17,
+  "CAN": 0,
+  "CHN": 2,
+  "CIV": 8,
+  "CMR": 8,
+  "COD": 22,
+  "COG": 3,
+  "COL": 22,
+  "COM": 0,
+  "CRI": 0,
+  "CYP": 0,
+  "DEU": 0,
+  "DJI": 1,
+  "DZA": 20,
+  "ECU": 3,
+  "EGY": 13,
+  "ERI": 3,
+  "ESP": 1,
+  "ETH": 22,
+  "FRA": 2,
+  "GBR": 1,
+  "GEO": 2,
+  "GHA": 4,
+  "GIN": 7,
+  "GMB": 0,
+  "GNB": 0,
+  "GTM": 3,
+  "GUY": 1,
+  "HND": 5,
+  "HRV": 0,
+  "HTI": 5,
+  "IDN": 10,
+  "IND": 22,
+  "IRN": 16,
+  "IRQ": 22,
+  "ISR": 18,
+  "ITA": 0,
+  "JAM": 1,
+  "JOR": 2,
+  "KEN": 20,
+  "KGZ": 3,
+  "KHM": 0,
+  "KWT": 1,
+  "LAO": 1,
+  "LBN": 9,
+  "LBR": 4,
+  "LBY": 10,
+  "LKA": 9,
+  "LSO": 0,
+  "MAR": 1,
+  "MDA": 0,
+  "MDG": 2,
+  "MEX": 19,
+  "MKD": 1,
+  "MLI": 14,
+  "MLT": 0,
+  "MMR": 22,
+  "MOZ": 7,
+  "MRT": 0,
+  "MYS": 1,
+  "NAM": 1,
+  "NER": 10,
+  "NGA": 22,
+  "NIC": 0,
+  "NLD": 0,
+  "NPL": 8,
+  "PAK": 22,
+  "PAN": 0,
+  "PER": 4,
+  "PHL": 22,
+  "PNG": 4,
+  "POL": 0,
+  "PRY": 0,
+  "QAT": 0,
+  "ROU": 0,
+  "RUS": 21,
+  "RWA": 2,
+  "SAU": 6,
+  "SDN": 22,
+  "SEN": 6,
+  "SLB": 0,
+  "SLE": 2,
+  "SLV": 2,
+  "SOM": 22,
+  "SRB": 0,
+  "SSD": 11,
+  "SWE": 0,
+  "SYR": 11,
+  "TCD": 17,
+  "TGO": 1,
+  "THA": 20,
+  "TJK": 5,
+  "TTO": 0,
+  "TUN": 5,
+  "TUR": 21,
+  "TZA": 3,
+  "UGA": 12,
+  "UKR": 8,
+  "USA": 1,
+  "UZB": 2,
+  "VEN": 15,
+  "YEM": 15,
+  "ZAF": 2,
+  "ZMB": 0,
+  "ZWE": 1
+ },
+ "ucdp_rows_total": 2816,
+ "ucdp_rows_type34": 2544,
+ "ucdp_history_first_year": 1946,
+ "ucdp_rows_type34_window": 897,
+ "ucdp_selection_window": [
+  2000,
+  2021
+ ],
+ "skeleton_panel_window": [
+  2006,
+  2021
+ ],
+ "ucdp_multicountry_location_rows": 0,
+ "ucdp_unresolved_locations": {},
+ "skeleton_country_type_composition": {
+  "AFG": {
+   "years_total": 22,
+   "years_type3": 2,
+   "years_type4": 20,
+   "conflicts": 2
+  },
+  "AGO": {
+   "years_total": 11,
+   "years_type3": 9,
+   "years_type4": 3,
+   "conflicts": 2
+  },
+  "AZE": {
+   "years_total": 9,
+   "years_type3": 0,
+   "years_type4": 9,
+   "conflicts": 1
+  },
+  "BDI": {
+   "years_total": 13,
+   "years_type3": 10,
+   "years_type4": 3,
+   "conflicts": 1
+  },
+  "BFA": {
+   "years_total": 4,
+   "years_type3": 0,
+   "years_type4": 4,
+   "conflicts": 2
+  },
+  "BGD": {
+   "years_total": 4,
+   "years_type3": 4,
+   "years_type4": 0,
+   "conflicts": 2
+  },
+  "CAF": {
+   "years_total": 15,
+   "years_type3": 4,
+   "years_type4": 11,
+   "conflicts": 2
+  },
+  "CHN": {
+   "years_total": 1,
+   "years_type3": 1,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "CIV": {
+   "years_total": 4,
+   "years_type3": 4,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "CMR": {
+   "years_total": 7,
+   "years_type3": 6,
+   "years_type4": 3,
+   "conflicts": 3
+  },
+  "COD": {
+   "years_total": 16,
+   "years_type3": 6,
+   "years_type4": 10,
+   "conflicts": 4
+  },
+  "COG": {
+   "years_total": 2,
+   "years_type3": 1,
+   "years_type4": 1,
+   "conflicts": 1
+  },
+  "COL": {
+   "years_total": 22,
+   "years_type3": 22,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "DZA": {
+   "years_total": 20,
+   "years_type3": 19,
+   "years_type4": 1,
+   "conflicts": 2
+  },
+  "EGY": {
+   "years_total": 8,
+   "years_type3": 8,
+   "years_type4": 0,
+   "conflicts": 2
+  },
+  "ERI": {
+   "years_total": 1,
+   "years_type3": 1,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "ETH": {
+   "years_total": 20,
+   "years_type3": 20,
+   "years_type4": 2,
+   "conflicts": 4
+  },
+  "GEO": {
+   "years_total": 2,
+   "years_type3": 1,
+   "years_type4": 1,
+   "conflicts": 1
+  },
+  "GIN": {
+   "years_total": 2,
+   "years_type3": 2,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "HTI": {
+   "years_total": 1,
+   "years_type3": 1,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "IDN": {
+   "years_total": 10,
+   "years_type3": 10,
+   "years_type4": 0,
+   "conflicts": 2
+  },
+  "IND": {
+   "years_total": 22,
+   "years_type3": 22,
+   "years_type4": 0,
+   "conflicts": 10
+  },
+  "IRN": {
+   "years_total": 15,
+   "years_type3": 15,
+   "years_type4": 0,
+   "conflicts": 3
+  },
+  "IRQ": {
+   "years_total": 18,
+   "years_type3": 2,
+   "years_type4": 16,
+   "conflicts": 1
+  },
+  "ISR": {
+   "years_total": 17,
+   "years_type3": 17,
+   "years_type4": 0,
+   "conflicts": 2
+  },
+  "JOR": {
+   "years_total": 1,
+   "years_type3": 1,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "KEN": {
+   "years_total": 7,
+   "years_type3": 4,
+   "years_type4": 3,
+   "conflicts": 1
+  },
+  "LBN": {
+   "years_total": 3,
+   "years_type3": 3,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "LBR": {
+   "years_total": 4,
+   "years_type3": 4,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "LBY": {
+   "years_total": 9,
+   "years_type3": 4,
+   "years_type4": 6,
+   "conflicts": 2
+  },
+  "LKA": {
+   "years_total": 8,
+   "years_type3": 8,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "MKD": {
+   "years_total": 1,
+   "years_type3": 1,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "MLI": {
+   "years_total": 13,
+   "years_type3": 6,
+   "years_type4": 9,
+   "conflicts": 4
+  },
+  "MMR": {
+   "years_total": 22,
+   "years_type3": 22,
+   "years_type4": 0,
+   "conflicts": 8
+  },
+  "MOZ": {
+   "years_total": 7,
+   "years_type3": 6,
+   "years_type4": 1,
+   "conflicts": 2
+  },
+  "MRT": {
+   "years_total": 1,
+   "years_type3": 0,
+   "years_type4": 1,
+   "conflicts": 1
+  },
+  "MYS": {
+   "years_total": 1,
+   "years_type3": 1,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "NER": {
+   "years_total": 9,
+   "years_type3": 2,
+   "years_type4": 7,
+   "conflicts": 2
+  },
+  "NGA": {
+   "years_total": 13,
+   "years_type3": 4,
+   "years_type4": 10,
+   "conflicts": 5
+  },
+  "NPL": {
+   "years_total": 7,
+   "years_type3": 7,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "PAK": {
+   "years_total": 17,
+   "years_type3": 17,
+   "years_type4": 4,
+   "conflicts": 3
+  },
+  "PER": {
+   "years_total": 4,
+   "years_type3": 4,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "PHL": {
+   "years_total": 22,
+   "years_type3": 22,
+   "years_type4": 1,
+   "conflicts": 3
+  },
+  "RUS": {
+   "years_total": 21,
+   "years_type3": 21,
+   "years_type4": 0,
+   "conflicts": 3
+  },
+  "RWA": {
+   "years_total": 10,
+   "years_type3": 3,
+   "years_type4": 7,
+   "conflicts": 1
+  },
+  "SDN": {
+   "years_total": 21,
+   "years_type3": 20,
+   "years_type4": 2,
+   "conflicts": 2
+  },
+  "SEN": {
+   "years_total": 3,
+   "years_type3": 3,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "SLE": {
+   "years_total": 2,
+   "years_type3": 1,
+   "years_type4": 1,
+   "conflicts": 1
+  },
+  "SOM": {
+   "years_total": 18,
+   "years_type3": 3,
+   "years_type4": 16,
+   "conflicts": 3
+  },
+  "SSD": {
+   "years_total": 11,
+   "years_type3": 9,
+   "years_type4": 2,
+   "conflicts": 1
+  },
+  "SYR": {
+   "years_total": 11,
+   "years_type3": 7,
+   "years_type4": 8,
+   "conflicts": 4
+  },
+  "TCD": {
+   "years_total": 16,
+   "years_type3": 16,
+   "years_type4": 0,
+   "conflicts": 2
+  },
+  "THA": {
+   "years_total": 19,
+   "years_type3": 19,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "TJK": {
+   "years_total": 5,
+   "years_type3": 5,
+   "years_type4": 0,
+   "conflicts": 2
+  },
+  "TUN": {
+   "years_total": 4,
+   "years_type3": 4,
+   "years_type4": 0,
+   "conflicts": 2
+  },
+  "TUR": {
+   "years_total": 21,
+   "years_type3": 21,
+   "years_type4": 0,
+   "conflicts": 3
+  },
+  "TZA": {
+   "years_total": 1,
+   "years_type3": 1,
+   "years_type4": 0,
+   "conflicts": 1
+  },
+  "UGA": {
+   "years_total": 17,
+   "years_type3": 7,
+   "years_type4": 10,
+   "conflicts": 1
+  },
+  "UKR": {
+   "years_total": 8,
+   "years_type3": 1,
+   "years_type4": 8,
+   "conflicts": 4
+  },
+  "USA": {
+   "years_total": 18,
+   "years_type3": 0,
+   "years_type4": 18,
+   "conflicts": 1
+  },
+  "UZB": {
+   "years_total": 2,
+   "years_type3": 1,
+   "years_type4": 1,
+   "conflicts": 1
+  },
+  "YEM": {
+   "years_total": 14,
+   "years_type3": 4,
+   "years_type4": 13,
+   "conflicts": 2
+  }
+ },
+ "skeleton_countries_only_type4": {
+  "AZE": {
+   "years_total": 9,
+   "years_type3": 0,
+   "years_type4": 9,
+   "conflicts": 1,
+   "conflict_ids": [
+    388
+   ],
+   "parties": [
+    "Government of Azerbaijan vs Republic of Artsakh"
+   ]
+  },
+  "BFA": {
+   "years_total": 4,
+   "years_type3": 0,
+   "years_type4": 4,
+   "conflicts": 2,
+   "conflict_ids": [
+    360,
+    13840
+   ],
+   "parties": [
+    "Government of Burkina Faso vs IS",
+    "Government of Burkina Faso vs JNIM"
+   ]
+  },
+  "MRT": {
+   "years_total": 1,
+   "years_type3": 0,
+   "years_type4": 1,
+   "conflicts": 1,
+   "conflict_ids": [
+    442
+   ],
+   "parties": [
+    "Government of Mauritania vs AQIM"
+   ]
+  },
+  "USA": {
+   "years_total": 18,
+   "years_type3": 0,
+   "years_type4": 18,
+   "conflicts": 1,
+   "conflict_ids": [
+    418
+   ],
+   "parties": [
+    "Government of United States of America vs al-Qaida"
+   ]
+  }
+ },
+ "skeleton_countries_dropped_only_type4": [],
+ "skeleton_countries_dropped_low_violence": [
+  "CHN",
+  "COG",
+  "GEO",
+  "JOR",
+  "MKD",
+  "MRT",
+  "MYS",
+  "PER",
+  "RWA",
+  "SEN",
+  "SLE",
+  "TJK",
+  "TUN",
+  "TZA",
+  "USA",
+  "UZB"
+ ],
+ "skeleton_countries_before_scope": 62,
+ "skeleton_countries_dropped_total": [
+  "CHN",
+  "COG",
+  "GEO",
+  "JOR",
+  "MKD",
+  "MRT",
+  "MYS",
+  "PER",
+  "RWA",
+  "SEN",
+  "SLE",
+  "TJK",
+  "TUN",
+  "TZA",
+  "USA",
+  "UZB"
+ ],
+ "skeleton_n_countries": 46,
+ "ucdp_active_country_years": 579,
+ "skeleton_active_only_via_type4_country_years": 158,
+ "skeleton_active_only_via_type4_by_country": {
+  "AFG": 20,
+  "IRQ": 16,
+  "SOM": 15,
+  "CAF": 11,
+  "COD": 10,
+  "UGA": 10,
+  "YEM": 10,
+  "AZE": 9,
+  "NGA": 9,
+  "MLI": 7,
+  "NER": 7,
+  "UKR": 7,
+  "LBY": 5,
+  "BFA": 4,
+  "SYR": 4,
+  "BDI": 3,
+  "KEN": 3,
+  "AGO": 2,
+  "SSD": 2,
+  "CMR": 1,
+  "DZA": 1,
+  "MOZ": 1,
+  "SDN": 1
+ },
+ "skeleton_conflict_years_elapsed_range": [
+  0,
+  73
+ ],
+ "skeleton_entry_flag_countries": {
+  "entry_type3=1, entry_type4=0": [
+   "BGD",
+   "CIV",
+   "COL",
+   "EGY",
+   "ERI",
+   "GIN",
+   "HTI",
+   "IDN",
+   "IND",
+   "IRN",
+   "ISR",
+   "LBN",
+   "LBR",
+   "LKA",
+   "MMR",
+   "NPL",
+   "RUS",
+   "TCD",
+   "THA",
+   "TUR"
+  ],
+  "entry_type3=1, entry_type4=1": [
+   "AFG",
+   "AGO",
+   "BDI",
+   "CAF",
+   "CMR",
+   "COD",
+   "DZA",
+   "ETH",
+   "IRQ",
+   "KEN",
+   "LBY",
+   "MLI",
+   "MOZ",
+   "NER",
+   "NGA",
+   "PAK",
+   "PHL",
+   "SDN",
+   "SOM",
+   "SSD",
+   "SYR",
+   "UGA",
+   "UKR",
+   "YEM"
+  ],
+  "entry_type3=0, entry_type4=1": [
+   "AZE",
+   "BFA"
+  ]
+ },
+ "skeleton_entry_flag_counts": {
+  "entry_type3=1, entry_type4=0": 20,
+  "entry_type3=1, entry_type4=1": 24,
+  "entry_type3=0, entry_type4=1": 2
+ },
+ "skeleton_rows": 736,
+ "skeleton_quiet_years_zeroed": 291,
+ "nisat_rows_total": 1529322,
+ "nisat_partner_name_distinct_raw": 558,
+ "nisat_partner_name_distinct_stripped": 313,
+ "nisat_reporter_name_distinct_stripped": 206,
+ "nisat_year_nonnumeric_rows": 14874,
+ "nisat_year_nonnumeric_values": {
+  "2005-06": 2237,
+  "2006-07": 1345,
+  "2004-05": 1059,
+  "2000-01": 998,
+  "2003-04": 942,
+  "2002-03": 927,
+  "2001-02": 869,
+  "1999-2000": 854,
+  "1995-1996": 767,
+  "1996-1997": 713,
+  "2007-08": 690,
+  "2013-14": 668,
+  "1998-1999": 663,
+  "1997-1998": 647,
+  "2012-13": 627,
+  "2010-11": 306,
+  "2008-09": 198,
+  "2011-12": 146,
+  "1998-99": 116,
+  "1997-98": 87,
+  "1989-90": 5,
+  "1995-96": 3,
+  "1996-97": 2,
+  "1994-95": 2,
+  "Unspecified Year": 1,
+  "1991-92": 1,
+  "1990-91": 1
+ },
+ "nisat_year_fiscal_booked_first": 14873,
+ "nisat_year_undatable_dropped": 1,
+ "nisat_year_undatable_values": {
+  "Unspecified Year": 1
+ },
+ "nisat_code_to_many_iso": {},
+ "nisat_iso_to_many_code": {
+  "DEU": {
+   "255": 86560,
+   "265": 1456
+  },
+  "SSD": {
+   "626": 28,
+   "178": 2
+  },
+  "YEM": {
+   "679": 758,
+   "678": 117,
+   "680": 47
+  }
+ },
+ "main_rows_del_smallarms": 1094743,
+ "main_rows_comtrade": 491931,
+ "main_rows_window": 245069,
+ "main_rows_export": 122324,
+ "main_currency_counts": {
+  "USD": 122324
+ },
+ "main_currency_counts_targets": {
+  "USD": 17090
+ },
+ "main_export_rows_unresolved_reporter": 0,
+ "main_export_unresolved_reporter_names": {},
+ "main_mirror_rows_to_targets": 17090,
+ "main_mirror_self_trade_rows_dropped": 0,
+ "main_mirror_self_trade_value_dropped": 0.0,
+ "main_mirror_fiscal_rows": 0,
+ "main_mirror_fiscal_value": 0.0,
+ "main_mirror_duplicate_rows_kept": 0,
+ "main_mirror_duplicate_value_kept": 0.0,
+ "main_duplicate_rows_whole_file_crosscheck": 19841,
+ "main_mirror_rows_without_numeric_value": 0,
+ "main_mirror_country_years_rows_but_no_value": [],
+ "main_mirror_supplier_group_rows": {
+  "oecd": 13437,
+  "other": 3253,
+  "rus": 201,
+  "chn": 199
+ },
+ "main_mirror_distinct_exporters": 112,
+ "main_mirror_country_years": 686,
+ "main_mirror_duplicate_country_years": 0,
+ "main_own_only_country_years": 6,
+ "main_own_only_value_sum": 1904948.0,
+ "main_own_only_by_country": {
+  "BDI": 5,
+  "COD": 1
+ },
+ "main_own_report_country_years_total": 378,
+ "main_mirror_per_year": {
+  "2006": {
+   "partners": 42,
+   "rows": 953,
+   "exporters": 64
+  },
+  "2007": {
+   "partners": 42,
+   "rows": 963,
+   "exporters": 54
+  },
+  "2008": {
+   "partners": 41,
+   "rows": 1038,
+   "exporters": 62
+  },
+  "2009": {
+   "partners": 43,
+   "rows": 1005,
+   "exporters": 65
+  },
+  "2010": {
+   "partners": 44,
+   "rows": 1148,
+   "exporters": 66
+  },
+  "2011": {
+   "partners": 42,
+   "rows": 1163,
+   "exporters": 62
+  },
+  "2012": {
+   "partners": 41,
+   "rows": 1093,
+   "exporters": 56
+  },
+  "2013": {
+   "partners": 45,
+   "rows": 1140,
+   "exporters": 60
+  },
+  "2014": {
+   "partners": 45,
+   "rows": 1146,
+   "exporters": 57
+  },
+  "2015": {
+   "partners": 43,
+   "rows": 1081,
+   "exporters": 58
+  },
+  "2016": {
+   "partners": 43,
+   "rows": 1000,
+   "exporters": 58
+  },
+  "2017": {
+   "partners": 45,
+   "rows": 1109,
+   "exporters": 57
+  },
+  "2018": {
+   "partners": 42,
+   "rows": 1126,
+   "exporters": 58
+  },
+  "2019": {
+   "partners": 42,
+   "rows": 1078,
+   "exporters": 62
+  },
+  "2020": {
+   "partners": 43,
+   "rows": 972,
+   "exporters": 56
+  },
+  "2021": {
+   "partners": 43,
+   "rows": 1075,
+   "exporters": 55
+  }
+ },
+ "main_mirror_per_year_active_only": {
+  "2006": {
+   "partners": 22,
+   "rows": 608,
+   "exporters": 58
+  },
+  "2007": {
+   "partners": 21,
+   "rows": 614,
+   "exporters": 51
+  },
+  "2008": {
+   "partners": 22,
+   "rows": 658,
+   "exporters": 56
+  },
+  "2009": {
+   "partners": 23,
+   "rows": 635,
+   "exporters": 58
+  },
+  "2010": {
+   "partners": 20,
+   "rows": 666,
+   "exporters": 55
+  },
+  "2011": {
+   "partners": 23,
+   "rows": 713,
+   "exporters": 57
+  },
+  "2012": {
+   "partners": 20,
+   "rows": 626,
+   "exporters": 48
+  },
+  "2013": {
+   "partners": 24,
+   "rows": 616,
+   "exporters": 51
+  },
+  "2014": {
+   "partners": 28,
+   "rows": 818,
+   "exporters": 55
+  },
+  "2015": {
+   "partners": 30,
+   "rows": 833,
+   "exporters": 56
+  },
+  "2016": {
+   "partners": 31,
+   "rows": 768,
+   "exporters": 53
+  },
+  "2017": {
+   "partners": 33,
+   "rows": 896,
+   "exporters": 53
+  },
+  "2018": {
+   "partners": 31,
+   "rows": 939,
+   "exporters": 53
+  },
+  "2019": {
+   "partners": 31,
+   "rows": 922,
+   "exporters": 60
+  },
+  "2020": {
+   "partners": 33,
+   "rows": 822,
+   "exporters": 53
+  },
+  "2021": {
+   "partners": 31,
+   "rows": 859,
+   "exporters": 53
+  }
+ },
+ "main_mirror_rows_active_only": 11993,
+ "unhcr_appl_rows_total": 125071,
+ "unhcr_appl_rows_filtered": 57226,
+ "unhcr_appl_persons_filtered": 20643343,
+ "unhcr_appl_procedure_types": {
+  "G": 49019,
+  "U": 7734,
+  "J": 473
+ },
+ "unhcr_appl_iso_name_disagreements": {},
+ "unhcr_appl_rows_noncountry_origin": 878,
+ "unhcr_appl_application_type_by_year": {
+  "2000": {
+   "<NA>": 0,
+   "A": 0,
+   "FA": 0,
+   "J": 0,
+   "N": 224,
+   "NR": 0,
+   "R": 0,
+   "RA": 0,
+   "SP": 0,
+   "V": 2657
+  },
+  "2001": {
+   "<NA>": 0,
+   "A": 0,
+   "FA": 0,
+   "J": 0,
+   "N": 276,
+   "NR": 0,
+   "R": 0,
+   "RA": 0,
+   "SP": 0,
+   "V": 2945
+  },
+  "2002": {
+   "<NA>": 0,
+   "A": 0,
+   "FA": 0,
+   "J": 0,
+   "N": 286,
+   "NR": 0,
+   "R": 0,
+   "RA": 0,
+   "SP": 0,
+   "V": 2986
+  },
+  "2003": {
+   "<NA>": 0,
+   "A": 0,
+   "FA": 0,
+   "J": 0,
+   "N": 287,
+   "NR": 0,
+   "R": 0,
+   "RA": 0,
+   "SP": 0,
+   "V": 3247
+  },
+  "2004": {
+   "<NA>": 0,
+   "A": 0,
+   "FA": 0,
+   "J": 0,
+   "N": 269,
+   "NR": 0,
+   "R": 0,
+   "RA": 0,
+   "SP": 0,
+   "V": 3232
+  },
+  "2005": {
+   "<NA>": 0,
+   "A": 0,
+   "FA": 0,
+   "J": 0,
+   "N": 231,
+   "NR": 0,
+   "R": 0,
+   "RA": 0,
+   "SP": 0,
+   "V": 3178
+  },
+  "2006": {
+   "<NA>": 101,
+   "A": 477,
+   "FA": 0,
+   "J": 1,
+   "N": 2544,
+   "NR": 319,
+   "R": 195,
+   "RA": 0,
+   "SP": 0,
+   "V": 0
+  },
+  "2007": {
+   "<NA>": 30,
+   "A": 575,
+   "FA": 38,
+   "J": 2,
+   "N": 2691,
+   "NR": 108,
+   "R": 154,
+   "RA": 0,
+   "SP": 0,
+   "V": 0
+  },
+  "2008": {
+   "<NA>": 7,
+   "A": 339,
+   "FA": 0,
+   "J": 1,
+   "N": 2966,
+   "NR": 245,
+   "R": 174,
+   "RA": 0,
+   "SP": 2,
+   "V": 0
+  },
+  "2009": {
+   "<NA>": 41,
+   "A": 441,
+   "FA": 0,
+   "J": 8,
+   "N": 2995,
+   "NR": 218,
+   "R": 150,
+   "RA": 0,
+   "SP": 0,
+   "V": 0
+  },
+  "2010": {
+   "<NA>": 3,
+   "A": 497,
+   "FA": 0,
+   "J": 1,
+   "N": 3192,
+   "NR": 274,
+   "R": 309,
+   "RA": 0,
+   "SP": 0,
+   "V": 0
+  },
+  "2011": {
+   "<NA>": 46,
+   "A": 484,
+   "FA": 0,
+   "J": 8,
+   "N": 3107,
+   "NR": 235,
+   "R": 411,
+   "RA": 0,
+   "SP": 44,
+   "V": 0
+  },
+  "2012": {
+   "<NA>": 93,
+   "A": 698,
+   "FA": 0,
+   "J": 2,
+   "N": 3069,
+   "NR": 192,
+   "R": 447,
+   "RA": 0,
+   "SP": 0,
+   "V": 0
+  },
+  "2013": {
+   "<NA>": 37,
+   "A": 791,
+   "FA": 0,
+   "J": 9,
+   "N": 3358,
+   "NR": 242,
+   "R": 550,
+   "RA": 0,
+   "SP": 0,
+   "V": 0
+  },
+  "2014": {
+   "<NA>": 0,
+   "A": 1033,
+   "FA": 0,
+   "J": 55,
+   "N": 3657,
+   "NR": 0,
+   "R": 653,
+   "RA": 0,
+   "SP": 0,
+   "V": 0
+  },
+  "2015": {
+   "<NA>": 0,
+   "A": 1104,
+   "FA": 0,
+   "J": 63,
+   "N": 3714,
+   "NR": 0,
+   "R": 707,
+   "RA": 0,
+   "SP": 0,
+   "V": 0
+  },
+  "2016": {
+   "<NA>": 0,
+   "A": 975,
+   "FA": 0,
+   "J": 59,
+   "N": 3686,
+   "NR": 0,
+   "R": 617,
+   "RA": 0,
+   "SP": 0,
+   "V": 0
+  },
+  "2017": {
+   "<NA>": 0,
+   "A": 1046,
+   "FA": 10,
+   "J": 33,
+   "N": 3785,
+   "NR": 0,
+   "R": 596,
+   "RA": 0,
+   "SP": 0,
+   "V": 0
+  },
+  "2018": {
+   "<NA>": 0,
+   "A": 1135,
+   "FA": 0,
+   "J": 149,
+   "N": 3858,
+   "NR": 0,
+   "R": 586,
+   "RA": 0,
+   "SP": 0,
+   "V": 0
+  },
+  "2019": {
+   "<NA>": 0,
+   "A": 1123,
+   "FA": 0,
+   "J": 35,
+   "N": 3940,
+   "NR": 29,
+   "R": 636,
+   "RA": 0,
+   "SP": 0,
+   "V": 0
+  },
+  "2020": {
+   "<NA>": 0,
+   "A": 1024,
+   "FA": 0,
+   "J": 23,
+   "N": 3325,
+   "NR": 25,
+   "R": 571,
+   "RA": 0,
+   "SP": 0,
+   "V": 0
+  },
+  "2021": {
+   "<NA>": 0,
+   "A": 1179,
+   "FA": 0,
+   "J": 125,
+   "N": 3309,
+   "NR": 28,
+   "R": 650,
+   "RA": 0,
+   "SP": 0,
+   "V": 0
+  },
+  "2022": {
+   "<NA>": 0,
+   "A": 1191,
+   "FA": 0,
+   "J": 122,
+   "N": 3958,
+   "NR": 28,
+   "R": 729,
+   "RA": 0,
+   "SP": 0,
+   "V": 0
+  },
+  "2023": {
+   "<NA>": 0,
+   "A": 1149,
+   "FA": 0,
+   "J": 4,
+   "N": 4127,
+   "NR": 69,
+   "R": 743,
+   "RA": 88,
+   "SP": 0,
+   "V": 0
+  },
+  "2024": {
+   "<NA>": 0,
+   "A": 1313,
+   "FA": 0,
+   "J": 8,
+   "N": 3871,
+   "NR": 59,
+   "R": 751,
+   "RA": 90,
+   "SP": 0,
+   "V": 0
+  },
+  "2025": {
+   "<NA>": 0,
+   "A": 1320,
+   "FA": 0,
+   "J": 7,
+   "N": 3674,
+   "NR": 189,
+   "R": 710,
+   "RA": 109,
+   "SP": 0,
+   "V": 0
+  },
+  "2026": {
+   "<NA>": 0,
+   "A": 1068,
+   "FA": 0,
+   "J": 0,
+   "N": 2601,
+   "NR": 146,
+   "R": 582,
+   "RA": 83,
+   "SP": 0,
+   "V": 0
+  }
+ },
+ "unhcr_appl_years_covered": [
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "unhcr_appl_years_uncovered_in_window": [],
+ "unhcr_appl_pre2006_rows_under_V_code": 12817,
+ "unhcr_appl_residual_J_min": 0.0,
+ "unhcr_appl_residual_J_sum": 290696.0,
+ "unhcr_poc_rows_total": 144492,
+ "unhcr_poc_iso_name_disagreements": {},
+ "unhcr_poc_rows_noncountry_origin": 5749,
+ "unhcr_poc_country_years": 7810,
+ "unhcr_poc_year_min": 1951,
+ "unhcr_delta_nan_for_missing_side": 362,
+ "refugee_delta_sign_counts_panel": {
+  "positive": 419,
+  "zero": 2,
+  "negative": 309,
+  "missing": 1
+ },
+ "refugee_delta_negative_share_panel": 0.4233,
+ "refugee_delta_sign_counts_source": {
+  "positive": 3897,
+  "zero": 621,
+  "negative": 2930,
+  "missing": 724
+ },
+ "refugee_delta_negative_share_source": 0.3934,
+ "refugee_delta_largest_negatives": {
+  "IRQ 2012": -682102.0,
+  "IRQ 2008": -405730.0,
+  "AFG 2011": -390276.0,
+  "IRQ 2013": -344743.0,
+  "IRQ 2011": -255270.0,
+  "AFG 2008": -224539.0,
+  "PAK 2016": -192467.0,
+  "BDI 2009": -187362.0,
+  "COL 2008": -178209.0,
+  "AFG 2016": -164847.0
+ },
+ "refugee_delta_negative_countries_in_panel": 46,
+ "sipri_header_line": 12,
+ "sipri_deal_rows": 29916,
+ "sipri_unresolved_recipients_rows": 666,
+ "sipri_unresolved_recipients": {
+  "Yugoslavia": 154,
+  "Czechoslovakia": 131,
+  "unknown recipient(s)": 62,
+  "House of Representatives (Libya)*": 36,
+  "United Nations**": 33,
+  "NATO**": 19,
+  "Hezbollah (Lebanon)*": 18,
+  "African Union**": 14,
+  "Northern Alliance (Afghanistan)*": 14,
+  "Houthi rebels (Yemen)*": 12,
+  "LF (Lebanon)*": 10,
+  "Mujahedin (Afghanistan)*": 10,
+  "Contras (Nicaragua)*": 9,
+  "Kosovo": 9,
+  "PLO (Israel)*": 9,
+  "SLA (Lebanon)*": 9,
+  "Syria rebels*": 9,
+  "LTTE (Sri Lanka)*": 8,
+  "Armas (Guatemala)*": 7,
+  "Amal (Lebanon)*": 5,
+  "Khmer Rouge (Cambodia)*": 5,
+  "Pathet Lao (Laos)*": 5,
+  "Southern rebels (Yemen)*": 5,
+  "FMLN (El Salvador)*": 4,
+  "Hamas (Palestine)*": 4,
+  "Lebanon Palestinian rebels*": 4,
+  "Ukraine Rebels*": 4,
+  "UNITA (Angola)*": 4,
+  "Darfur rebels (Sudan)*": 3,
+  "GUNT (Chad)*": 3,
+  "RSF (Sudan)*": 3,
+  "unknown rebel group*": 3,
+  "ZAPU (Zimbabwe)*": 3,
+  "NTC (Libya)*": 2,
+  "PKK (Turkiye)*": 2,
+  "Provisional IRA (UK)*": 2,
+  "RUF (Sierra Leone)*": 2,
+  "United Wa State (Myanmar)*": 2,
+  "Viet Cong (South Vietnam)*": 2,
+  "ANC (South Africa)*": 1
+ },
+ "sipri_rows_no_delivered_tiv": 0,
+ "sipri_rows_to_targets": 10626,
+ "sipri_rows_no_delivery_year_dropped": 276,
+ "sipri_tiv_no_delivery_year_dropped": 0.0,
+ "sipri_target_rows_no_tiv_dropped": 0,
+ "sipri_rows_unparseable_years_dropped": 0,
+ "sipri_deals_spread_over_multiple_years": 4604,
+ "sipri_tiv_spread_over_multiple_years": 607257.6,
+ "sipri_max_delivery_years_in_one_deal": 41,
+ "sipri_max_delivery_span_years": 41,
+ "sipri_delivery_year_count_distribution": {
+  "1": 5746,
+  "2": 2510,
+  "3": 952,
+  "4": 432,
+  "5": 279,
+  "6": 137,
+  "7": 68,
+  "8": 49,
+  "9": 25,
+  "10": 49,
+  "11": 19,
+  "12": 17,
+  "13": 8,
+  "14": 7,
+  "15": 9
+ },
+ "sipri_category_rows": {
+  "cw": 7236,
+  "noncw": 1752,
+  "other": 1362
+ },
+ "sipri_category_tiv": {
+  "cw": 546390.29,
+  "noncw": 175395.44,
+  "other": 37189.13
+ },
+ "sipri_other_descriptions_tiv": {
+  "air-search radar": 10103.9,
+  "fire-control radar": 4125.7,
+  "turbofan": 2481.2,
+  "air-search/fire-control radar": 2159.0,
+  "vehicle engine": 1799.1,
+  "turbojet": 1785.2,
+  "ship engine": 1738.3,
+  "combat aircraft radar": 1638.5,
+  "naval gun": 1433.0,
+  "aircraft engine": 1239.0,
+  "artillery locating radar": 953.3,
+  "infantry fighting vehicle turret": 932.2,
+  "anti-ship torpedo": 714.7,
+  "height-finding radar": 653.5,
+  "anti-submarine sonar": 588.0,
+  "aircraft electro-optical system": 537.0,
+  "air-search system": 492.0,
+  "air/sea-search radar": 451.0,
+  "gas turbine": 442.0,
+  "multi-function radar": 390.0,
+  "maritime patrol aircraft radar": 378.5,
+  "self-propelled gun turret": 365.0,
+  "multi-role radar": 344.5,
+  "airborne early-warning radar": 230.0,
+  "tank chassis": 220.0,
+  "ground surveillance radar": 171.1,
+  "turboprop": 150.0,
+  "sea-search radar": 122.0,
+  "air refuel system": 90.0,
+  "aircraft reconnaissance system": 84.0,
+  "combat helicopter radar": 66.0,
+  "submarine sonar": 60.0,
+  "tank turret": 46.4,
+  "signals intelligence system": 37.5,
+  "self-propelled gun chassis": 31.9,
+  "reconnaissance/signals intelligence system": 30.0,
+  "tank destroyer turret": 28.8,
+  "electro-optical system": 27.5,
+  "coastal defence gun": 20.0,
+  "electro-optical fire-control system": 12.5
+ },
+ "sipri_description_category_map": {
+  "cw": [
+   "(armed) light helicopter",
+   "(armed) reconnaissance drone",
+   "(armed) trainer aircraft",
+   "(armed) transport helicopter",
+   "air-to-surface missile",
+   "air-to-surface/anti-ship missile",
+   "air-to-surface/surface-to-surface missile",
+   "airborne early-warning aircraft",
+   "airborne early-warning helicopter",
+   "airborne early-warning/ground surveillance aircraft",
+   "anti-radar missile",
+   "anti-radar/air-to-surface missile",
+   "anti-ship missile",
+   "anti-ship/air-to-ground/surface-to-air missile",
+   "anti-ship/anti-radar missile",
+   "anti-ship/land-attack missile",
+   "anti-submarine aircraft",
+   "anti-submarine helicopter",
+   "anti-tank missile",
+   "anti-tank/air-to-surface missile",
+   "armed drone",
+   "armoured bridgelayer",
+   "armoured engineer vehicle",
+   "armoured personnel carrier",
+   "armoured reconnaissance vehicle",
+   "armoured reconnaissance/fire-support vehicle",
+   "armoured recovery vehicle",
+   "armoured supply vehicle",
+   "bomber aircraft",
+   "combat helicopter",
+   "fighter aircraft",
+   "fighter/ground-attack aircraft",
+   "fire-support vehicle",
+   "ground surveillance aircraft",
+   "ground-attack aircraft",
+   "guided bomb",
+   "guided glide bomb",
+   "guided rocket",
+   "guided rocket/air-to-surface missile",
+   "guided shell",
+   "heavy transport aircraft",
+   "heavy transport helicopter",
+   "helicopter",
+   "infantry fighting vehicle",
+   "land-attack missile",
+   "light aircraft",
+   "light helicopter",
+   "light tank",
+   "light transport aircraft",
+   "light transport airship",
+   "light/trainer aircraft",
+   "loitering munition",
+   "long-range air-to-air missile",
+   "maritime patrol aircraft",
+   "maritime patrol drone",
+   "mortar",
+   "multiple rocket launcher",
+   "naval multiple rocket launcher",
+   "one-way attack drone",
+   "reconnaissance aircraft",
+   "reconnaissance drone",
+   "self-propelled gun",
+   "self-propelled mortar",
+   "short-range air-to-air missile",
+   "signals intelligence aircraft",
+   "surface-to-surface missile",
+   "surface-to-surface missile launcher",
+   "tank",
+   "tank destroyer",
+   "tanker/transport aircraft",
+   "target tow aircraft",
+   "towed gun",
+   "trainer aircraft",
+   "trainer/combat aircraft",
+   "transport aircraft",
+   "transport helicopter"
+  ],
+  "noncw": [
+   "aircraft carrier",
+   "amphibious assault ship",
+   "anti-aircraft gun",
+   "anti-aircraft gun system",
+   "anti-aircraft gun turret",
+   "anti-aircraft gun/surface-to-air missile system",
+   "anti-ballistic missile missile",
+   "anti-ship/anti-submarine torpedo",
+   "anti-submarine rocket launcher",
+   "anti-submarine torpedo",
+   "anti-submarine/ship torpedo",
+   "cargo ship",
+   "coastal defence system",
+   "corvette",
+   "corvette/minesweeper",
+   "cruiser",
+   "destroyer",
+   "frigate",
+   "frigate/landing ship",
+   "gunboat",
+   "landing craft",
+   "landing craft/patrol boat",
+   "landing ship",
+   "midget submarine",
+   "minehunter",
+   "minehunter/minesweeper",
+   "minelayer",
+   "minesweeper",
+   "missile boat",
+   "mobile surface-to-air missile system",
+   "naval surface-to-air missile system",
+   "nuclear submarine",
+   "patrol boat",
+   "patrol ship",
+   "patrol ship/frigate",
+   "patrol ship/support ship",
+   "portable surface-to-air missile",
+   "replenishment ship",
+   "replenishment tanker",
+   "salvage ship",
+   "self-propelled air-defence system",
+   "self-propelled anti-aircraft gun",
+   "signals intelligence ship",
+   "submarine",
+   "support craft",
+   "support ship",
+   "support/landing ship",
+   "surface-to-air missile",
+   "surface-to-air missile system",
+   "surveillance satellite",
+   "survey ship",
+   "tanker",
+   "torpedo boat",
+   "training ship",
+   "transport craft",
+   "transport ship",
+   "tug"
+  ],
+  "other": [
+   "air refuel system",
+   "air-search radar",
+   "air-search system",
+   "air-search/fire-control radar",
+   "air/sea-search radar",
+   "airborne early-warning radar",
+   "aircraft electro-optical system",
+   "aircraft engine",
+   "aircraft reconnaissance system",
+   "anti-ship torpedo",
+   "anti-submarine sonar",
+   "artillery locating radar",
+   "coastal defence gun",
+   "combat aircraft radar",
+   "combat helicopter radar",
+   "electro-optical fire-control system",
+   "electro-optical system",
+   "fire-control radar",
+   "gas turbine",
+   "ground surveillance radar",
+   "ground-surveillance radar",
+   "height-finding radar",
+   "helicopter turret",
+   "infantry fighting vehicle turret",
+   "maritime patrol aircraft radar",
+   "multi-function radar",
+   "multi-role radar",
+   "naval gun",
+   "reconnaissance/signals intelligence system",
+   "sea-search radar",
+   "self-propelled gun chassis",
+   "self-propelled gun turret",
+   "ship engine",
+   "signals intelligence system",
+   "submarine sonar",
+   "tank chassis",
+   "tank destroyer turret",
+   "tank turret",
+   "turbofan",
+   "turbojet",
+   "turboprop",
+   "vehicle engine"
+  ]
+ },
+ "sipri_delivery_year_rows_in_window": 5197,
+ "sipri_country_years": 569,
+ "sipri_duplicate_country_years": 0,
+ "wdi_pop_rows_raw": 266,
+ "wdi_pop_aggregate_rows_dropped": 48,
+ "wdi_pop_aggregate_codes_dropped": [
+  "AFE",
+  "AFW",
+  "ARB",
+  "CEB",
+  "CSS",
+  "EAP",
+  "EAR",
+  "EAS",
+  "ECA",
+  "ECS",
+  "EMU",
+  "EUU",
+  "FCV",
+  "HIC",
+  "HPC",
+  "IBD",
+  "IBT",
+  "IDA",
+  "IDB",
+  "IDX",
+  "LAC",
+  "LCN",
+  "LDC",
+  "LIC",
+  "LMC",
+  "LMY",
+  "LTE",
+  "MEA",
+  "MIC",
+  "MNA",
+  "NAC",
+  "OED",
+  "OSS",
+  "PRE",
+  "PSS",
+  "PST",
+  "SAS",
+  "SSA",
+  "SSF",
+  "SST",
+  "TEA",
+  "TEC",
+  "TLA",
+  "TMN",
+  "TSA",
+  "TSS",
+  "UMC",
+  "WLD"
+ ],
+ "wdi_pop_country_year_observations": 14292,
+ "wdi_gdppc_rows_raw": 266,
+ "wdi_gdppc_aggregate_rows_dropped": 48,
+ "wdi_gdppc_aggregate_codes_dropped": [
+  "AFE",
+  "AFW",
+  "ARB",
+  "CEB",
+  "CSS",
+  "EAP",
+  "EAR",
+  "EAS",
+  "ECA",
+  "ECS",
+  "EMU",
+  "EUU",
+  "FCV",
+  "HIC",
+  "HPC",
+  "IBD",
+  "IBT",
+  "IDA",
+  "IDB",
+  "IDX",
+  "LAC",
+  "LCN",
+  "LDC",
+  "LIC",
+  "LMC",
+  "LMY",
+  "LTE",
+  "MEA",
+  "MIC",
+  "MNA",
+  "NAC",
+  "OED",
+  "OSS",
+  "PRE",
+  "PSS",
+  "PST",
+  "SAS",
+  "SSA",
+  "SSF",
+  "SST",
+  "TEA",
+  "TEC",
+  "TLA",
+  "TMN",
+  "TSA",
+  "TSS",
+  "UMC",
+  "WLD"
+ ],
+ "wdi_gdppc_country_year_observations": 11533,
+ "polity_rows_raw": 2324,
+ "polity_indicators": 14,
+ "polity_rows_polity2": 166,
+ "polity_last_year_in_file": 2020,
+ "polity_special_codes_in_file": 5,
+ "polity_special_codes_detail": {
+  "BEL | 1830": -88.0,
+  "FRA | 1940": -66.0,
+  "FRA | 1941": -66.0,
+  "FRA | 1942": -66.0,
+  "FRA | 1943": -66.0
+ },
+ "polity_special_codes_in_subsample": 0,
+ "polity_countries": 166,
+ "polity_countries_per_year_tail": {
+  "2014": 164,
+  "2015": 164,
+  "2016": 164,
+  "2017": 164,
+  "2018": 164,
+  "2019": 1,
+  "2020": 1
+ },
+ "polity_last_well_covered_year": 2018,
+ "polity_thin_years_detail": {
+  "2019": [
+   "USA"
+  ],
+  "2020": [
+   "USA"
+  ]
+ },
+ "polity_missing_target_countries": [
+  "COD"
+ ],
+ "main_panel_src_none_rows": 50,
+ "main_panel_src_none_share": 0.0679,
+ "main_panel_src_none_by_country": {
+  "ERI": 15,
+  "SSD": 10,
+  "SOM": 6,
+  "BDI": 6,
+  "LBR": 4,
+  "SYR": 3,
+  "COD": 2,
+  "TCD": 2,
+  "MMR": 1,
+  "GIN": 1
+ },
+ "main_panel_src_mirror_rows": 686,
+ "main_panel_appl_zero_filled_rows": 6,
+ "main_panel_appl_nan_uncovered_years_rows": 0,
+ "main_panel_appl_uncovered_years": [],
+ "main_panel_ged_zero_filled_rows": 0,
+ "main_panel_ged_zero_rows": 145,
+ "main_panel_ged_deaths_total": 1329839,
+ "main_panel_sipri_zero_filled_rows": 167,
+ "main_panel_refugees_stock_missing": 5,
+ "main_panel_refugees_stock_zero": 1,
+ "main_panel_pop_missing": 0,
+ "main_panel_gdppc_missing": 21,
+ "main_panel_gdppc_lag1_missing": 19,
+ "main_panel_polity_missing": 176,
+ "main_panel_polity_missing_2021": 46,
+ "main_panel_pop_coverage": 1.0,
+ "main_panel_gdppc_coverage": 0.9715,
+ "main_panel_pop_missing_by_country": {},
+ "main_panel_gdppc_missing_by_country": {
+  "ERI": 10,
+  "SSD": 8,
+  "YEM": 3
+ },
+ "main_panel_polity_missing_by_country": {
+  "AFG": 11,
+  "AGO": 3,
+  "AZE": 3,
+  "BDI": 3,
+  "BFA": 3,
+  "BGD": 3,
+  "CAF": 3,
+  "CIV": 3,
+  "CMR": 3,
+  "COD": 16,
+  "COL": 3,
+  "DZA": 3,
+  "EGY": 3,
+  "ERI": 3,
+  "ETH": 3,
+  "GIN": 3,
+  "HTI": 3,
+  "IDN": 3,
+  "IND": 3,
+  "IRN": 3,
+  "IRQ": 7,
+  "ISR": 3,
+  "KEN": 3,
+  "LBN": 3,
+  "LBR": 3,
+  "LBY": 3,
+  "LKA": 3,
+  "MLI": 3,
+  "MMR": 3,
+  "MOZ": 3,
+  "NER": 3,
+  "NGA": 3,
+  "NPL": 3,
+  "PAK": 3,
+  "PHL": 3,
+  "RUS": 3,
+  "SDN": 10,
+  "SOM": 4,
+  "SSD": 8,
+  "SYR": 3,
+  "TCD": 3,
+  "THA": 3,
+  "TUR": 3,
+  "UGA": 3,
+  "UKR": 3,
+  "YEM": 3
+ },
+ "main_panel_active_conflict_rows": 445,
+ "main_panel_leading_blank_blocks": {
+  "SSD 2006-2010": 5
+ },
+ "wdi_lcu_per_usd_rows_raw": 266,
+ "wdi_lcu_per_usd_country_year_observations": 12640,
+ "alt_rows_del_smallarms": 1094743,
+ "alt_rows_window": 250002,
+ "alt_rows_export": 138594,
+ "alt_currency_counts": {
+  "USD": 91871,
+  "EUR": 35569,
+  "<empty>": 10162,
+  "CHF": 523,
+  "SEK": 401,
+  "JPY": 23,
+  "SKK": 21,
+  "ZAR": 15,
+  "NOK": 8,
+  "ALL": 1
+ },
+ "alt_currency_counts_targets": {
+  "USD": 13026,
+  "EUR": 3895,
+  "<empty>": 1798,
+  "CHF": 68,
+  "SEK": 23,
+  "ZAR": 6,
+  "SKK": 5
+ },
+ "alt_export_rows_unresolved_reporter": 391,
+ "alt_export_unresolved_reporter_names": {
+  "European Union": 391
+ },
+ "alt_mirror_rows_to_targets": 18753,
+ "alt_mirror_self_trade_rows_dropped": 0,
+ "alt_mirror_self_trade_value_dropped": 0.0,
+ "alt_mirror_fiscal_rows": 56,
+ "alt_mirror_fiscal_value": 74939000.0,
+ "alt_fx_rows_unmapped_currency_dropped": 0,
+ "alt_fx_unmapped_currency_detail": {},
+ "alt_fx_rows_defunct_currency_dropped": 0,
+ "alt_fx_defunct_currency_detail": {},
+ "alt_fx_rows_skk_after_2008_dropped": 0,
+ "alt_fx_skk_after_2008_value": 0.0,
+ "alt_fx_rows_no_rate_dropped": 0,
+ "alt_fx_no_rate_detail": {},
+ "alt_fx_rate_examples": {
+  "EUR 2010": 0.754308990105961,
+  "EUR 2021": 0.84549413889045
+ },
+ "alt_fx_rows_converted_nonusd": 5727,
+ "alt_mirror_duplicate_rows_kept": 400,
+ "alt_mirror_duplicate_value_kept": 24054002.84847864,
+ "alt_duplicate_rows_whole_file_crosscheck": 19841,
+ "alt_mirror_rows_without_numeric_value": 2241,
+ "alt_mirror_country_years_rows_but_no_value": [
+  "BDI 2006",
+  "COD 2012",
+  "ERI 2008",
+  "GIN 2015",
+  "SSD 2014",
+  "TCD 2007"
+ ],
+ "alt_mirror_supplier_group_rows": {
+  "oecd": 13514,
+  "other": 2696,
+  "rus": 152,
+  "chn": 150
+ },
+ "alt_mirror_distinct_exporters": 107,
+ "alt_mirror_country_years": 517,
+ "alt_mirror_duplicate_country_years": 0,
+ "alt_own_only_country_years": 2,
+ "alt_own_only_value_sum": 1900785.0,
+ "alt_own_only_by_country": {
+  "BDI": 2
+ },
+ "alt_own_report_country_years_total": 298,
+ "alt_mirror_per_year": {
+  "2006": {
+   "partners": 42,
+   "rows": 3175,
+   "exporters": 67
+  },
+  "2007": {
+   "partners": 42,
+   "rows": 1582,
+   "exporters": 59
+  },
+  "2008": {
+   "partners": 41,
+   "rows": 1204,
+   "exporters": 67
+  },
+  "2009": {
+   "partners": 43,
+   "rows": 1112,
+   "exporters": 68
+  },
+  "2010": {
+   "partners": 44,
+   "rows": 1259,
+   "exporters": 69
+  },
+  "2011": {
+   "partners": 43,
+   "rows": 1277,
+   "exporters": 66
+  },
+  "2012": {
+   "partners": 41,
+   "rows": 1197,
+   "exporters": 58
+  },
+  "2013": {
+   "partners": 45,
+   "rows": 1222,
+   "exporters": 62
+  },
+  "2014": {
+   "partners": 45,
+   "rows": 1226,
+   "exporters": 59
+  },
+  "2015": {
+   "partners": 43,
+   "rows": 1149,
+   "exporters": 61
+  },
+  "2016": {
+   "partners": 43,
+   "rows": 1000,
+   "exporters": 58
+  },
+  "2017": {
+   "partners": 45,
+   "rows": 1109,
+   "exporters": 57
+  }
+ },
+ "alt_mirror_per_year_active_only": {
+  "2006": {
+   "partners": 22,
+   "rows": 2009,
+   "exporters": 61
+  },
+  "2007": {
+   "partners": 21,
+   "rows": 1039,
+   "exporters": 56
+  },
+  "2008": {
+   "partners": 22,
+   "rows": 766,
+   "exporters": 62
+  },
+  "2009": {
+   "partners": 23,
+   "rows": 705,
+   "exporters": 63
+  },
+  "2010": {
+   "partners": 20,
+   "rows": 736,
+   "exporters": 58
+  },
+  "2011": {
+   "partners": 23,
+   "rows": 773,
+   "exporters": 61
+  },
+  "2012": {
+   "partners": 20,
+   "rows": 690,
+   "exporters": 51
+  },
+  "2013": {
+   "partners": 24,
+   "rows": 657,
+   "exporters": 53
+  },
+  "2014": {
+   "partners": 28,
+   "rows": 881,
+   "exporters": 57
+  },
+  "2015": {
+   "partners": 30,
+   "rows": 882,
+   "exporters": 57
+  },
+  "2016": {
+   "partners": 31,
+   "rows": 768,
+   "exporters": 53
+  },
+  "2017": {
+   "partners": 33,
+   "rows": 896,
+   "exporters": 53
+  }
+ },
+ "alt_mirror_rows_active_only": 10802,
+ "alt_panel_src_none_rows": 35,
+ "alt_panel_src_none_share": 0.0634,
+ "alt_panel_src_none_by_country": {
+  "ERI": 11,
+  "SSD": 10,
+  "SOM": 5,
+  "BDI": 3,
+  "COD": 1,
+  "GIN": 1,
+  "MMR": 1,
+  "LBR": 1,
+  "SYR": 1,
+  "TCD": 1
+ },
+ "alt_panel_src_mirror_rows": 517,
+ "alt_panel_appl_zero_filled_rows": 6,
+ "alt_panel_appl_nan_uncovered_years_rows": 0,
+ "alt_panel_appl_uncovered_years": [],
+ "alt_panel_ged_zero_filled_rows": 0,
+ "alt_panel_ged_zero_rows": 125,
+ "alt_panel_ged_deaths_total": 884149,
+ "alt_panel_sipri_zero_filled_rows": 132,
+ "alt_panel_refugees_stock_missing": 5,
+ "alt_panel_refugees_stock_zero": 1,
+ "alt_panel_pop_missing": 0,
+ "alt_panel_gdppc_missing": 10,
+ "alt_panel_gdppc_lag1_missing": 9,
+ "alt_panel_polity_missing": 36,
+ "alt_panel_polity_missing_2021": 0,
+ "alt_panel_pop_coverage": 1.0,
+ "alt_panel_gdppc_coverage": 0.9819,
+ "alt_panel_pop_missing_by_country": {},
+ "alt_panel_gdppc_missing_by_country": {
+  "ERI": 6,
+  "SSD": 4
+ },
+ "alt_panel_polity_missing_by_country": {
+  "AFG": 8,
+  "COD": 12,
+  "IRQ": 4,
+  "SDN": 6,
+  "SOM": 1,
+  "SSD": 5
+ },
+ "alt_panel_active_conflict_rows": 313,
+ "alt_panel_leading_blank_blocks": {
+  "SSD 2006-2010": 5
+ },
+ "compare_common_window_rows": 552,
+ "compare_main_observed": 516,
+ "compare_alt_observed": 517,
+ "compare_both_observed": 516,
+ "compare_correlation_level": 0.9496,
+ "compare_correlation_log": 0.9778,
+ "compare_alt_only_rows": 1,
+ "compare_main_only_rows": 0,
+ "main_check_appl_residual_min": 0.0,
+ "main_check_nisat_split_max_abs_error": 0.0,
+ "main_check_sipri_split_max_abs_error": 9.094947017729282e-13,
+ "main_check_entry_flag_groups": {
+  "0 | 1": 2,
+  "1 | 0": 20,
+  "1 | 1": 24
+ },
+ "main_check_ged_nonstate_residual": 119286.0,
+ "main_check_problems": [],
+ "main_check_gdppc_lag_mismatches": 0,
+ "main_check_gdppc_lag_present_without_source": 0,
+ "alt_check_appl_residual_min": 0.0,
+ "alt_check_nisat_split_max_abs_error": 2.9802322387695312e-08,
+ "alt_check_sipri_split_max_abs_error": 9.094947017729282e-13,
+ "alt_check_entry_flag_groups": {
+  "0 | 1": 2,
+  "1 | 0": 20,
+  "1 | 1": 24
+ },
+ "alt_check_ged_nonstate_residual": 87938.0,
+ "alt_check_problems": [],
+ "alt_check_gdppc_lag_mismatches": 0,
+ "alt_check_gdppc_lag_present_without_source": 0,
+ "diag_mirror_years_by_watch_country": {
+  "SYR": 13,
+  "IRQ": 16,
+  "SOM": 10,
+  "AFG": 16,
+  "YEM": 16,
+  "COD": 14,
+  "MMR": 15
+ },
+ "diag_active_conflict_rows": 445,
+ "mt_benchmark_ours": {
+  "mcw_tiv": {
+   "n": 445,
+   "mean": 317.6773050158127,
+   "min": 0.0,
+   "max": 5418.173234296663,
+   "zeros": 54,
+   "ln_n": 391,
+   "ln_mean": 4.33,
+   "ln_min": -1.27,
+   "ln_max": 8.6
+  },
+  "smallarms_usd": {
+   "n": 423,
+   "mean": 18498718.76359338,
+   "min": 1.0,
+   "max": 204900475.0,
+   "zeros": 0,
+   "ln_n": 423,
+   "ln_mean": 14.78,
+   "ln_min": 0.0,
+   "ln_max": 19.14
+  }
+ },
+ "mt_benchmark_active_rows": 445,
+ "main_panel_rows": 736,
+ "alt_panel_rows": 552,
+ "all_problems": []
+}

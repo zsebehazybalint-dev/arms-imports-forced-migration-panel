@@ -1,0 +1,28 @@
+# Fegyverimport és kényszermigráció — futtatási környezet
+#
+# A verziók arra a környezetre vannak rögzítve, amelyen a dolgozat minden
+# táblázata és ábrája legyártásra került (Python 3.12, Windows 11).
+#
+#   python -m venv .venv
+#   .venv\Scripts\activate        # Linux/macOS: source .venv/bin/activate
+#   pip install -r requirements.txt
+
+# --- numerikus alap --------------------------------------------------------
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.1
+
+# --- ökonometria: kétutas FE, RE/Mundlak, PPML, klaszterezett SE -----------
+linearmodels==7.1
+statsmodels==0.15.0
+
+# --- ábrák -----------------------------------------------------------------
+matplotlib==3.11.2
+
+# --- Excel-be olvasás (UN DESA .xlsx) és kiírás (panel-munkafüzetek) -------
+openpyxl==3.1.5
+
+# --- notebook-futtatás -----------------------------------------------------
+jupyterlab>=4.6
+ipykernel>=7.0
+nbconvert>=7.16

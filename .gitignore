@@ -1,0 +1,79 @@
+# --- Nyers adat ------------------------------------------------------------
+# A futtatáshoz szükséges összes adat BENNE VAN a repóban (lásd
+# data/raw/README.md); itt csak az nem, ami nem férne el.
+#
+# A UCDP GED teljes exportja 274 MB — a GitHub 100 MB-os fájllimitje fölött.
+# A repó a tényleg használt hat oszlop gzippelt kivonatát viszi
+# (GEDEvent_v26_1_slim.csv.gz, ugyanaz a 417 968 esemény-sor, azonos
+# ledger-számok). Ha valaki beteszi a teljes CSV-t, az kap elsőbbséget, de nem
+# verziózódik:
+data/raw/UCDP Georeferenced Event Dataset/GEDEvent_v26_1.csv
+
+# A források mellé letöltött, de a kód által nem használt extrák (lábjegyzet-
+# és indikátor-metaadatfájlok, copyright-PDF-ek, a 2024-es UN DESA kiadás, a
+# régi "Refugee Data Finder" mappa). A Metadata_Country_*.csv NEM tartozik ide:
+# abból szűri ki a kód a WDI aggregátum-sorait.
+data/raw/**/Metadata_Indicator_*.csv
+data/raw/**/footnotes*.csv
+data/raw/**/metadata_*.txt
+data/raw/**/*.pdf
+data/raw/UN International Migrant Stock/undesa_pd_2024_*.xlsx
+data/raw/Refugee Data Finder/
+
+# --- Újragenerálható köztes kimenetek -------------------------------------
+# Ezeket a notebookok futás közben állítják elő; a dolgozathoz szükséges
+# riportok (reports/, panel_codebook.md, panel_build_ledger.md) verziózva
+# vannak, ezek nem.
+data/processed/*_xlsx.xlsx
+data/processed/combined_country_standardized*.csv
+data/processed/overlap_*.csv
+data/interim/
+
+# --- Python ----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Virtuális környezet és környezeti változók ----------------------------
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# --- Jupyter ---------------------------------------------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.jupyter/
+profile_default/
+ipython_config.py
+
+# --- Eszközök és gyorsítótárak --------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipython/
+.cache/
+
+# --- Szerkesztő és operációs rendszer -------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# --- Office-ideiglenes és egyéb ideiglenes fájlok -------------------------
+~$*
+*.tmp
+*.bak
+*.log
